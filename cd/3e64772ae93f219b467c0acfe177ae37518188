@@ -1,0 +1,34 @@
+src/loader.rs
+  s_0dc53afdc93b03::t_c90f1a92986e8c 22
+  s_0dc53afdc93b03::t_45125e919f7a11 1-21,23-157
+Cargo.toml
+  s_0dc53afdc93b03::t_890e437cb0d9a8 5-14,16-23
+  s_0dc53afdc93b03::t_f59d3f9eda2b73 15
+src/lib.rs
+  s_0dc53afdc93b03::t_1ba25022df1691 1-15,17-27
+  s_0dc53afdc93b03::t_5a95707b9564a0 16
+src/mmap.rs
+  s_0dc53afdc93b03::t_a8e4f63deb4a56 1-69
+rustfmt.toml
+  s_0dc53afdc93b03::t_818e6823f8d362 1-3
+README.md
+  s_0dc53afdc93b03::t_e8e097348a25cc 1-63
+src/prefetch.rs
+  s_0dc53afdc93b03::t_21a76bc1f13204 1-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "cd3e64772ae93f219b467c0acfe177ae37518188",
+  "prompts": {},
+  "sessions": {
+    "s_0dc53afdc93b03": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_17cfc60e7ffe42Z265p0ivzYO0",
+        "model": "minimax-m3-free"
+      },
+      "human_author": "Jackson57279 <otdoges@proton.me>"
+    }
+  }
+}
