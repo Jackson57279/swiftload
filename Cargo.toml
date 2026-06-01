@@ -1,0 +1,23 @@
+[package]
+name = "swiftload"
+version = "0.1.0"
+edition = "2024"
+authors = ["Jackson57279 <otdoges@proton.me>"]
+description = "Fast memory-mapped model loader with async prefetch"
+license = "MIT"
+repository = "https://github.com/Jackson57279/swiftload"
+keywords = ["ml", "inference", "loading", "mmap", "io"]
+categories = ["filesystem", "asynchronous", "science"]
+rust-version = "1.85"
+
+[dependencies]
+memmap2 = "0.9"
+tokio = { version = "1", features = ["rt", "fs", "io-util", "macros"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
